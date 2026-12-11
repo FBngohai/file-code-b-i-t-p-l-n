@@ -1,5 +1,5 @@
 /*
- * DE TAI 14 - QUAN LY VA XU LY DON HANG
+ * DE TAI 14 - QUAN LY VA XU LY DON HANG   // cường vào cập nhật
  */
 #include <errno.h>
 #include <limits.h>
