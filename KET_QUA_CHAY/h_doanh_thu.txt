@@ -1,0 +1,86 @@
+HE THONG QUAN LY VA XU LY DON HANG
+Luu y: hay nhap tieng Viet khong dau trong terminal.
+
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: Doanh thu chi tinh cac don DA_XU_LY.
+Doanh thu: 0
+
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+=============== QUEUE DON HANG ===============
+1. Tao don hang
+2. Xu ly don tiep theo (FIFO)
+3. Huy don dang cho (dua vao Stack)
+4. Xem Queue dang cho xu ly
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: Da xu ly don DH001 - KH01.
+
+=============== QUEUE DON HANG ===============
+1. Tao don hang
+2. Xu ly don tiep theo (FIFO)
+3. Huy don dang cho (dua vao Stack)
+4. Xem Queue dang cho xu ly
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: Doanh thu chi tinh cac don DA_XU_LY.
+Doanh thu: 250000
+
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: Ket thuc demo.

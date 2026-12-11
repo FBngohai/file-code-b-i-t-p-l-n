@@ -1,0 +1,39 @@
+HE THONG QUAN LY VA XU LY DON HANG
+Luu y: hay nhap tieng Viet khong dau trong terminal.
+
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: MA_DON | MA_KH                | GIO   |  TONG_TIEN | TRANG_THAI
+---------------------------------------------------------------------
+DH002  | KH02                 | 08:30 |     850000 | CHO_XU_LY
+DH006  | KH05                 | 08:30 |     850000 | CHO_XU_LY
+
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: Ket thuc demo.

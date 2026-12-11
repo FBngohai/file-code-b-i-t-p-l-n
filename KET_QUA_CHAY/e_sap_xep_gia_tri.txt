@@ -1,0 +1,100 @@
+HE THONG QUAN LY VA XU LY DON HANG
+Luu y: hay nhap tieng Viet khong dau trong terminal.
+
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+DANH SACH LIEN KET
+MA_DON | MA_KH                | GIO   |  TONG_TIEN | TRANG_THAI
+---------------------------------------------------------------------
+DH001  | KH01                 | 09:15 |     250000 | CHO_XU_LY
+DH002  | KH02                 | 08:30 |     850000 | CHO_XU_LY
+DH003  | KH03                 | 10:05 |     180000 | CHO_XU_LY
+DH004  | KH01                 | 07:45 |     420000 | CHO_XU_LY
+DH005  | KH04                 | 11:00 |     195000 | CHO_XU_LY
+DH006  | KH05                 | 08:30 |     850000 | CHO_XU_LY
+
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+=============== BUBBLE SORT ==================
+1. Sap xep danh sach
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+1. Tong tien tang dan
+2. Tong tien giam dan
+3. Thoi gian tang dan
+4. Thoi gian giam dan
+B. Quay lai menu truoc (hoac 0)
+Chon cach sap xep: KET QUA BUBBLE SORT
+
+DANH SACH LIEN KET
+MA_DON | MA_KH                | GIO   |  TONG_TIEN | TRANG_THAI
+---------------------------------------------------------------------
+DH003  | KH03                 | 10:05 |     180000 | CHO_XU_LY
+DH005  | KH04                 | 11:00 |     195000 | CHO_XU_LY
+DH001  | KH01                 | 09:15 |     250000 | CHO_XU_LY
+DH004  | KH01                 | 07:45 |     420000 | CHO_XU_LY
+DH002  | KH02                 | 08:30 |     850000 | CHO_XU_LY
+DH006  | KH05                 | 08:30 |     850000 | CHO_XU_LY
+
+=============== BUBBLE SORT ==================
+1. Sap xep danh sach
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+1. Tong tien tang dan
+2. Tong tien giam dan
+3. Thoi gian tang dan
+4. Thoi gian giam dan
+B. Quay lai menu truoc (hoac 0)
+Chon cach sap xep: KET QUA BUBBLE SORT
+
+DANH SACH LIEN KET
+MA_DON | MA_KH                | GIO   |  TONG_TIEN | TRANG_THAI
+---------------------------------------------------------------------
+DH002  | KH02                 | 08:30 |     850000 | CHO_XU_LY
+DH006  | KH05                 | 08:30 |     850000 | CHO_XU_LY
+DH004  | KH01                 | 07:45 |     420000 | CHO_XU_LY
+DH001  | KH01                 | 09:15 |     250000 | CHO_XU_LY
+DH005  | KH04                 | 11:00 |     195000 | CHO_XU_LY
+DH003  | KH03                 | 10:05 |     180000 | CHO_XU_LY
+
+=============== BUBBLE SORT ==================
+1. Sap xep danh sach
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: Ket thuc demo.

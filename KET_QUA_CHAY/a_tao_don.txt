@@ -1,0 +1,63 @@
+HE THONG QUAN LY VA XU LY DON HANG
+Luu y: hay nhap tieng Viet khong dau trong terminal.
+
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+=============== QUEUE DON HANG ===============
+1. Tao don hang
+2. Xu ly don tiep theo (FIFO)
+3. Huy don dang cho (dua vao Stack)
+4. Xem Queue dang cho xu ly
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: Nhap B de huy thao tac va quay lai menu truoc.
+Ma khach hang: Thoi gian dat (HH:MM): Tong tien: Da tao don DH007. Don dang o trang thai CHO_XU_LY.
+
+=============== QUEUE DON HANG ===============
+1. Tao don hang
+2. Xu ly don tiep theo (FIFO)
+3. Huy don dang cho (dua vao Stack)
+4. Xem Queue dang cho xu ly
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: 
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: Nhap ma don can tra: MA_DON | MA_KH                | GIO   |  TONG_TIEN | TRANG_THAI
+---------------------------------------------------------------------
+DH007  | KH99                 | 22:10 |     123456 | CHO_XU_LY
+
+============= DANH SACH LIEN KET =============
+1. Xem danh sach don hang
+2. Tra cuu theo ma
+3. Don co tong tien lon nhat
+4. Thong ke doanh thu
+B. Quay lai menu truoc (hoac 0)
+Chon chuc nang: 
+================ QUAN LY DON HANG ================
+1. Quan ly Queue don hang
+2. Quan ly Stack don huy
+3. Danh sach lien ket
+4. Sap xep Bubble Sort
+B. Hien lai menu chinh
+0. Thoat
+=================================================
+Chon muc: Ket thuc demo.
