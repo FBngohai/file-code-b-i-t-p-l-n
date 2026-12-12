@@ -49,3 +49,30 @@ If the concept you need isn't in the glossary yet, that's a signal: either you'r
 If your output contradicts an existing ADR, surface it explicitly rather than silently overriding:
 
 > _Contradicts ADR-0007 (event-sourced orders), but worth reopening because…_
+
+
+2.1 Lựa chọn cấu trúc dữ liệu
+Chương trình được xây dựng để quản lý và xử lý đơn hàng cho cửa hàng trực tuyến, trong đó mỗi đơn hàng gồm nhiều thông tin (mã đơn hàng, mã khách hàng, thời gian đặt hàng, tổng tiền và trạng thái đơn hàng).
+Vì số lượng đơn hàng có thể thay đổi liên tục trong quá trình hoạt động của cửa hàng nên việc sử dụng mảng tĩnh là không phù hợp.
+Do đó, danh sách liên kết đơn (Singly Linked List) được chọn làm cấu trúc dữ liệu chính vì có các ưu điểm:
+Kích thước linh hoạt: Có thể thêm đơn hàng mới dễ dàng trong quá trình chạy.
+Tiết kiệm bộ nhớ: Chỉ cấp phát khi cần thêm đơn hàng mới.
+Thuận tiện trong việc sắp xếp: Chỉ cần thay đổi liên kết giữa các nút mà không cần hoán đổi dữ liệu của đơn hàng.
+Dễ mở rộng: Có thể thêm các trường thông tin khác mà không ảnh hưởng đến cấu trúc tổng thể.
+Ngoài ra, chương trình còn sử dụng hai cấu trúc dữ liệu:
+Hàng đợi (Queue): Quản lý các đơn hàng đang chờ xử lý theo nguyên tắc FIFO (First In, First Out – Vào trước, ra trước), đảm bảo đơn hàng được đặt trước sẽ được xử lý trước.
+Ngăn xếp (Stack): Quản lý các đơn hàng đã hủy theo nguyên tắc LIFO (Last In, First Out – Vào sau, ra trước), cho phép khôi phục đơn hàng vừa hủy gần nhất.
+Cấu trúc được sử dụng trong chương trình:
+typedef enum {
+    STATUS_PENDING,
+    STATUS_PROCESSED,
+    STATUS_CANCELED
+} TrangThaiDon;
+
+typedef struct {
+    char id[MAX_ID];
+    char customer_id[MAX_CUSTOMER_ID];
+    char placed_at[MAX_TIME];
+    long long total;
+    TrangThaiDon status;
+} DonHang;
